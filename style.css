@@ -1,6 +1,6 @@
 .container {
-    width: 600px;
-    height: 600px;
+    width: 800px;
+    height: 800px;
     display: flex;
     flex-direction: column;
     gap: 5px;
@@ -14,8 +14,8 @@
 
 .box {
     box-sizing: border-box;
-    flex-basis: 6.25%;
-    border-width: 5px;
+ 
+    border-width: 1px;
     border-style: solid;
     border-color: black;
 }
