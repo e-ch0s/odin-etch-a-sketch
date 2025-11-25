@@ -1,0 +1,27 @@
+.container {
+    width: 600px;
+    height: 600px;
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+
+.row {
+    flex-grow: 1;
+    display: flex;
+    gap: 5px;
+}
+
+.box {
+    box-sizing: border-box;
+    flex-basis: 6.25%;
+    border-width: 5px;
+    border-style: solid;
+    border-color: black;
+}
+
+button {
+    width: 200px;
+    height: 50px;
+    border-radius: 40px;
+}
